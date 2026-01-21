@@ -1,0 +1,25 @@
+name: pet_marketplace # Project name
+description: Flutter Pet Marketplace App for University Project # Project name and description
+version: 1.0.0+1  # App version
+
+environment:  # Dart SDK environment
+  sdk: ">=3.0.0 <4.0.0" # Dart SDK version
+
+dependencies: # Project dependencies
+  flutter: 
+    sdk: flutter # Flutter SDK
+  http: ^1.1.0 # For making HTTP requests
+  provider: ^6.0.5 # State management
+  intl: ^0.18.1 # For date formatting
+  flutter_dotenv: ^5.1.0 # For environment variables
+  cached_network_image: ^3.3.0  # For image caching
+
+dev_dependencies: # Development dependencies 
+  flutter_test:  # Flutter testing framework
+    sdk: flutter # flutter
+  flutter_lints: ^3.0.0 # Linting rules for Flutter
+
+flutter: # Flutter-specific configurations
+  uses-material-design: true # Use Material Design components
+  assets: # Asset files to include
+    - .env  # Only .env, no other assets unless you have them
